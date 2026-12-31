@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How much refund do I get if I cancel 10 days before departure?",
+    "expected_answer": "A full refund.",
+    "relevant": [
+      {
+        "source": "sample_policy.txt",
+        "evidence": "7 or more days before departure receive a full refund"
+      }
+    ]
+  },
+  {
+    "question": "What refund applies to a cancellation 3 days before departure?",
+    "expected_answer": "A 50 percent refund.",
+    "relevant": [
+      {
+        "source": "sample_policy.txt",
+        "evidence": "less than 7 days before departure receive a 50 percent refund"
+      }
+    ]
+  },
+  {
+    "question": "What is the checked baggage limit?",
+    "expected_answer": "One bag of up to 23 kg per traveller.",
+    "relevant": [
+      {
+        "source": "sample_policy.txt",
+        "evidence": "one bag of up to 23 kg"
+      }
+    ]
+  }
+]
